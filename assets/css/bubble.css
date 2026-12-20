@@ -1,0 +1,109 @@
+/* DYFI Tamil Nadu — floating Dialogflow chat widget */
+.dyfi-chat-widget {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 12000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  font-family: var(--ff, "Noto Sans Tamil", Arial, sans-serif);
+}
+.dyfi-chat-launcher {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(145deg, #ed1717, #b90000);
+  box-shadow: 0 8px 26px rgba(170, 0, 0, .34);
+  cursor: pointer;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.dyfi-chat-launcher:hover { transform: translateY(-3px) scale(1.04); box-shadow: 0 12px 30px rgba(170,0,0,.42); }
+.dyfi-chat-launcher:active { transform: scale(.96); }
+.dyfi-chat-launcher:focus-visible { outline: 3px solid #d50000; outline-offset: 4px; }
+.dyfi-chat-launch-icon, .dyfi-chat-launch-close { grid-area: 1 / 1; font-size: 23px; transition: opacity .2s ease, transform .25s ease; }
+.dyfi-chat-launch-close { opacity: 0; transform: rotate(-80deg) scale(.6); }
+.dyfi-chat-launcher.is-open .dyfi-chat-launch-icon { opacity: 0; transform: scale(.6); }
+.dyfi-chat-launcher.is-open .dyfi-chat-launch-close { opacity: 1; transform: none; }
+.dyfi-chat-dot { position: absolute; top: 2px; right: 1px; width: 11px; height: 11px; border: 2px solid #fff; border-radius: 50%; background: #25b46b; }
+.dyfi-chat-launcher.is-open .dyfi-chat-dot { display: none; }
+
+.dyfi-chat-panel {
+  width: min(390px, calc(100vw - 28px));
+  height: min(650px, calc(100dvh - 112px));
+  min-height: 360px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(0,0,0,.12);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 55px rgba(0,0,0,.24);
+  transform-origin: bottom right;
+  animation: dyfiChatIn .22s ease both;
+}
+.dyfi-chat-panel[hidden] { display: none; }
+.dyfi-chat-header {
+  min-height: 66px;
+  flex: 0 0 66px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 12px;
+  color: #fff;
+  background: linear-gradient(110deg, #d50000, #a90000);
+}
+.dyfi-chat-avatar { width: 40px; height: 40px; flex: 0 0 40px; display: grid; place-items: center; border-radius: 50%; color: #c90000; background: #fff; font-size: 18px; }
+.dyfi-chat-heading { min-width: 0; display: flex; flex: 1; flex-direction: column; line-height: 1.35; }
+.dyfi-chat-heading strong { font-size: .94rem; font-weight: 700; }
+.dyfi-chat-heading small { font-size: .72rem; opacity: .9; }
+.dyfi-chat-actions { display: flex; gap: 5px; }
+.dyfi-chat-control { width: 34px; height: 34px; border: 0; border-radius: 50%; color: #fff; background: rgba(255,255,255,.16); cursor: pointer; }
+.dyfi-chat-control:hover { background: rgba(255,255,255,.28); }
+.dyfi-chat-body { position: relative; flex: 1; min-height: 0; overflow: hidden; background: #fff; }
+.dyfi-chat-body df-messenger {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  --df-messenger-chat-window-width: 100%;
+  --df-messenger-chat-window-height: 100%;
+  --df-messenger-chat-window-offset: 0;
+  --df-messenger-button-titlebar-color: #d50000;
+  --df-messenger-chat-background: #fff;
+  --df-messenger-send-icon: #d50000;
+  --df-messenger-user-message: #d50000;
+  --df-messenger-bot-message: #f1f1f1;
+  --df-messenger-font-color: #222;
+  --df-messenger-input-box-color: #fff;
+  --df-messenger-input-font-color: #222;
+}
+.dyfi-chat-loading, .dyfi-chat-error { min-height: 100%; display: grid; place-items: center; padding: 24px; text-align: center; color: #555; font-size: .9rem; }
+.dyfi-chat-error { color: #a00000; }
+@keyframes dyfiChatIn { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: none; } }
+@media (max-width: 600px) {
+  .dyfi-chat-widget { right: max(12px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); }
+  .dyfi-chat-launcher { width: 56px; height: 56px; }
+  .dyfi-chat-panel {
+    position: fixed;
+    right: max(8px, env(safe-area-inset-right));
+    bottom: calc(78px + env(safe-area-inset-bottom));
+    width: min(420px, calc(100vw - 16px));
+    height: min(72dvh, 620px);
+    min-height: 340px;
+    border-radius: 16px;
+  }
+}
+@media (max-width: 360px) {
+  .dyfi-chat-panel { height: min(68dvh, 560px); min-height: 320px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dyfi-chat-panel { animation: none; }
+  .dyfi-chat-launcher, .dyfi-chat-launch-icon, .dyfi-chat-launch-close { transition: none; }
+}
