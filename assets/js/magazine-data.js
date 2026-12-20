@@ -1,0 +1,48 @@
+/* DYFI Tamil Nadu — இளைஞர் முழக்கம் (ilangarmuzhakkam.html) content. EDIT HERE.
+   Every item below is DEMONSTRATION content assembled only from text/images that already exist on this website (demo: true).
+   It is NOT news and has no author or date. To publish real news, replace/add items and set demo:false, then add a real date.
+   Fields: id (letters/digits/hyphen), cat (category label), date (e.g. "20 டிசம்பர் 2026" - leave "" if unknown), title, desc (short text),
+           body (array of paragraphs for Read More), img (existing image path, optional), link ({href,label}, optional), demo (true/false).
+   The first item is the lead story, the next two are the secondary featured stories, the rest go to the latest-news feed. */
+window.DYFI_MAGAZINE = [
+  { id: "kalvi", cat: "முழக்கம்", date: "", demo: true, img: "assets/images/p1.webp",
+    title: "அனைவருக்கும் கல்வி", desc: "இந்தியாவில் இருக்கும் ஒவ்வொரு மாணவனும் கல்வியை இலவசமாக கற்க வேண்டும்.",
+    body: ["இந்தியாவில் இருக்கும் ஒவ்வொரு மாணவனும் கல்வியை இலவசமாக கற்க வேண்டும்.", "\"அனைவருக்கும் கல்வி\" என்பது இந்திய ஜனநாயக வாலிபர் சங்கம் - தமிழ் மாநிலக் குழுவின் முதன்மை முழக்கங்களில் ஒன்று."],
+    link: { href: "about.html", label: "DYFI பற்றி அறிய" } },
+  { id: "velai", cat: "முழக்கம்", date: "", demo: true, img: "assets/images/p2.webp",
+    title: "அனைவருக்கும் வேலை", desc: "ஒவ்வொரு இளைஞருக்கும் வேலை வாய்ப்பினை அரசாங்கம் அமைத்து தர வேண்டும்.",
+    body: ["இந்தியாவில் இருக்கும் ஒவ்வொரு இளைஞனும் காண வேலையை தரும் என்கின்ற நம்பிக்கையோடு அரசாங்கம் ஆனது ஒவ்வொரு இளைஞருக்கும் வேலை வாய்ப்பினை அமைத்து தர வேண்டும்.", "\"அனைவருக்கும் வேலை\" என்பது DYFI-யின் முக்கிய முழக்கம்."],
+    link: { href: "index.html#products", label: "எங்கள் முழக்கம்" } },
+  { id: "sugadharam", cat: "முழக்கம்", date: "", demo: true, img: "assets/images/p3.webp",
+    title: "அனைவருக்கும் சுகாதாரம்", desc: "இந்திய குடிமகன் ஒவ்வொருவருக்கும் இலவசமாக மருத்துவம் கிடைக்க வேண்டும்.",
+    body: ["இந்திய குடிமகன் ஒவ்வொருவருக்கும் இலவசமாக மருத்துவம் என்பது கிடைக்க வேண்டும்.", "கல்வி, வேலை, சுகாதாரம் - இளைஞர்களின் இந்த உரிமைகளுக்காக DYFI களத்தில் நிற்கிறது."],
+    link: { href: "index.html#products", label: "எங்கள் முழக்கம்" } },
+  { id: "iyakkam", cat: "இணைந்திட", date: "", demo: true, img: "assets/images/emblem.png",
+    title: "இயக்கத்தில் இணையுங்கள்", desc: "DYFI-யில் உறுப்பினராக / தன்னார்வலராக இணைய படிவம் தயாராக உள்ளது.",
+    body: ["இந்திய ஜனநாயக வாலிபர் சங்கத்தில் இணைய விரும்புவோர் இணையதளத்தில் உள்ள உறுப்பினர் / தன்னார்வலர் படிவத்தைப் பயன்படுத்தலாம்."],
+    link: { href: "careers.html", label: "படிவத்திற்குச் செல்ல" } },
+  { id: "nirvagigal", cat: "அமைப்பு", date: "", demo: true, img: "assets/images/Map/selva.webp",
+    title: "மாநில நிர்வாகிகள்", desc: "மாநிலத் தலைவர், செயலாளர், பொருளாளர் மற்றும் மாவட்ட நிர்வாகிகள் விவரம்.",
+    body: ["மாநிலத் தலைவர் செல்வராஜ், மாநிலச் செயலாளர் எஸ்.கார்த்திக், மாநிலப் பொருளாளர் தீ.சந்துரு ஆகியோர் உள்ளிட்ட நிர்வாகிகளின் விவரங்கள் இணையதளத்தின் நிர்வாகிகள் பக்கத்தில் உள்ளன."],
+    link: { href: "team.html", label: "நிர்வாகிகள் பக்கம்" } },
+  { id: "amaipu-sattam", cat: "அமைப்பு", date: "", demo: true, img: "assets/images/p1.webp",
+    title: "அமைப்பு சட்டம் - எண்ணிம நூலாக", desc: "DYFI அமைப்புச் சட்டத்தை இணையதளத்திலேயே படிக்கலாம்; PDF பதிவிறக்கம் செய்யலாம்.",
+    body: ["DYFI அமைப்புச் சட்டம் இணையதளத்தில் எண்ணிம நூல் வடிவில் உள்ளது. அதைப் பக்கம் பக்கமாகப் படிக்கலாம்; PDF ஆகப் பதிவிறக்கம் செய்யலாம்."],
+    link: { href: "constitution.html", label: "அமைப்பு சட்டம்" } },
+  { id: "sevaigal", cat: "சேவைகள்", date: "", demo: true, img: "assets/images/p2.webp",
+    title: "எங்கள் சேவைகள்", desc: "இரத்ததானம், பண்பாடு, விளையாட்டு, போதைக்கு எதிரான இயக்கங்கள் உள்ளிட்ட பணிகள்.",
+    body: ["இரத்ததான கழகம், பண்பாட்டு கழகம், விளையாட்டு கழகம், போதைக்கு எதிரான இயக்கங்கள், வாசகர் வட்டம், திறன் மேம்பாட்டு பயிற்சி, வேலை வாய்ப்பு உள்ளிட்ட பல பிரிவுகள் DYFI இணையதளத்தின் சேவைகள் பகுதியில் பட்டியலிடப்பட்டுள்ளன."],
+    link: { href: "index.html#services", label: "சேவைகள் பகுதி" } },
+  { id: "uruppinargal", cat: "உறுப்பினர்கள்", date: "", demo: true, img: "assets/images/p3.webp",
+    title: "உறுப்பினர் சேர்க்கை விபரம்", desc: "தமிழ்நாடு முழுவதும் உள்ள உறுப்பினர்கள் எண்ணிக்கை - மாவட்ட வாரியாக.",
+    body: ["இணையதளத்தில் தற்போது காட்டப்படும் எண்ணிக்கையின்படி தமிழ்நாடு முழுவதும் 4,14,509 உறுப்பினர்கள் உள்ளனர். மாவட்ட வாரியான விவரங்கள் முகப்புப் பக்கத்தில் உள்ளன."],
+    link: { href: "index.html#partners", label: "உறுப்பினர் விபரம்" } },
+  { id: "bhagat-singh", cat: "உத்வேகம்", date: "", demo: true, img: "assets/images/bhagat.png",
+    title: "எங்கள் உத்வேகம் - பகத்சிங்", desc: "இளைஞர்களின் உத்வேகமாக DYFI இணையதளம் குறிப்பிடும் புரட்சியாளர் பகத்சிங்.",
+    body: ["புரட்சியாளர் பகத்சிங் இளைஞர்களின் உத்வேகமாக DYFI இணையதளத்தின் முகப்புப் பக்கத்தில் குறிப்பிடப்படுகிறார்."],
+    link: { href: "index.html#inspiration", label: "உத்வேகம் பகுதி" } },
+  { id: "samuga-oodagam", cat: "சமூக ஊடகம்", date: "", demo: true, img: "assets/images/p1.webp",
+    title: "DYFI சமூக ஊடகப் பதிவுகள்", desc: "முகப்புப் பக்கத்தில் Instagram மற்றும் Facebook பதிவுகள் தொகுக்கப்பட்டுள்ளன.",
+    body: ["DYFI தமிழ்நாடு மாநிலக்குழுவின் Instagram மற்றும் Facebook பதிவுகளுக்கான இணைப்புகள் முகப்புப் பக்கத்தின் புகைப்படத் தொகுப்புப் பகுதியில் உள்ளன."],
+    link: { href: "index.html#social", label: "பதிவுகளைக் காண" } }
+];
