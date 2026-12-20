@@ -1,0 +1,33 @@
+DYFI TAMILNADU WEBSITE — MOBILE UI/UX + CHATBOT UPDATE
+
+Modified:
+- index.html, team.html, about.html, contact.html, careers.html
+- terms/faq.html, terms/privacy.html, terms/tac.html
+- assets/css/dyfi.css
+
+New:
+- chatbot.html
+
+Key changes:
+- Removed the floating Dialogflow widget from the existing content pages.
+- Added the "Chatbot Query" sidebar item to all pages that have the shared sidebar.
+- Added a dedicated chatbot page that reuses the existing Dialogflow agent ID, title, language code and chat icon; it requests automatic expansion.
+- Added mobile layout corrections and dedicated responsive chatbot styling.
+
+Important integration notes:
+- The existing Dialogflow agent ID is retained. Dialogflow still requires network access and the agent's configured integrations/permissions to be active.
+- The website source cannot intercept Android's native system Back key by itself. The Android WebView Activity should send Back to WebView history first (webView.canGoBack()/webView.goBack()) so the chatbot page closes and the previous page is restored. No Android project source was included in the supplied ZIP, so native Java/Kotlin code was not modified or tested.
+- External links may still be handled by the Android host according to its WebViewClient policy. Internal website links remain same-view links.
+- Validate the Dialogflow expand behaviour on the target Android WebView version and the deployed HTTPS site; a static source check cannot confirm a live agent response.
+
+Place chatbot.html in the project root beside index.html. Keep the assets folder structure unchanged.
+
+=== DEC 2026 CONTROLLED UPGRADE ===
+- Home: new hero text + rotating DYFI star; stats reduced to the members counter only; editorial photo mosaic; Instagram/Facebook gallery (assets/js/social.js);
+  identity section with new image (p3.webp); Bhagat Singh section now shows two YouTube players (set URLs in assets/js/videos-data.js -> DYFI_INSPIRATION_VIDEOS).
+- New page ilangarmuzhakkam.html (assets/css/magazine.css, assets/js/magazine.js, assets/js/magazine-data.js). All items are demo content - edit magazine-data.js.
+- Gallery: max 30 images, only filled slots are shown (assets/js/gallery-data.js).
+- Quick-access bubble on all pages (assets/css/bubble.css, assets/js/bubble.js).
+- Removed: Firebase (SDK imports, config, visitor counter, firbase/ folder), chatbot.html, Dialogflow, all chatbot CSS and links.
+- sw.js cache bumped to dyfi-v12; removed two cache entries that pointed to files that do not exist (assets/set.png, assets/images/profile.png).
+

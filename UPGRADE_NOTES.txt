@@ -1,0 +1,32 @@
+DYFI TAMILNADU - WEBAPP UPGRADE (on top of the mobile + chatbot version)
+
+New files: manifest.webmanifest, sw.js, offline.html, 404.html, robots.txt, sitemap.xml,
+           assets/css/app.css, assets/js/app.js, assets/images/icon-192/512/maskable-512.png, apple-touch-icon.png
+Changed:   all HTML pages (head metadata, theme init, app.css/app.js includes); index.html hero image priority
+
+Added: installable PWA with offline fallback; day/night mode (follows device, remembered); reading progress bar;
+forms validate and submit in-page (no redirect to another site); district search + sort; SEO tags,
+social-share tags, Organization data and sitemap using only details already on the site.
+
+Deploy notes: serve over HTTPS from the site root (service worker + canonical URLs assume https://dyfitamilnadu.org/).
+After changing cached files, bump const V in sw.js. chatbot.html is unchanged. Live Dialogflow, Web3Forms and
+Android WebView behaviour were not tested here.
+
+PART 1 - அமைப்பு சட்டம் (Constitution) digital book
+Replaced: terms/privacy.html removed; every Privacy policy link now points to constitution.html (அமைப்பு சட்டம்); sidebar entry added.
+New: constitution.html, assets/css/constitution.css, assets/js/constitution.js, assets/constitution/p01-p33.webp, assets/docs/DYFI-Constitution.pdf
+The book shows the 33 scanned pages of the official PDF unchanged (no retyping). Search is not included: the scan has no text layer.
+
+PART 2 - Leaders (team.html): state President/Secretary/Treasurer cards (existing photos kept, names per official list, treasurer phone), 41 district cards with search by district/president/secretary, live counters. Data: assets/js/leaders.js (blank = placeholder text).
+
+PART 3 - Skeuomorphic + neumorphic skin: assets/css/neo.css (loaded last on every page except chatbot.html) and assets/js/neo.js (floating mobile nav). Content, IDs, classes and scripts unchanged.
+
+PART 3 (revised) - Full skeuomorphic skin: assets/css/skeu.css replaces neo.css/neo.js. No bottom or floating navigation; existing sidebar and top bar restyled. Chatbot page styled too.
+
+PART 4 - Red+black skeuomorphic theme (stripes/side lines removed); constitution zoom contained in viewer + full-screen close; team page: 11 state cards + 41 expandable district cards driven by assets/js/leaders-data.js; chatbot FAQ buttons call df-messenger.sendQuery.
+
+PART 6 - Reference-based redesign: assets/css/ui.css, assets/js/ui.js (collapsible desktop sidebar, mobile slide-in, page search), gallery.html + gallery.js (edit window.DYFI_GALLERY in gallery.html to add images). skeu.css removed.
+
+PART 7 - Home: 6-image gallery preview + 3 YouTube cards (assets/js/videos-data.js), full-screen hero (Home only). Gallery: 100 slots (assets/js/gallery-data.js), See More dialogs, lightbox. Team: set.png avatars, WhatsApp for valid numbers, placeholder 1234567890 without links, executive section (leaders-data.js stateExecutive).
+
+PART 8 - Team page rebuilt (4 state leaders, executive, 41 districts as profile rows with call + WhatsApp), data in assets/js/leaders-data.js (stateLeadership, stateExecutive, districts), default photo assets/images/profile.png; page transitions + staggered reveals; chatbot FAQ opens the conversation with status line.
