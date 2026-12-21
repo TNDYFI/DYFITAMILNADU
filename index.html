@@ -68,7 +68,74 @@
 <p class="vg-sub"><b>பகத்சிங்</b><small>Bhagat Singh</small></p>
 <div class="vg" id="vgGrid"></div><noscript><p class="so-ns">காணொளிகளைக் காண JavaScript தேவை.</p></noscript></div></section>
 <section class="cta"><div class="wrap"><h2 data-a="t">இணைந்திடுங்கள்</h2><p data-a="u">அனைவருக்கும் | கல்வி | அனைவருக்கும் | வேலை</p><a class="btn-d" href="careers.html" data-a="z"><i class="fa-solid fa-user-plus" aria-hidden="true"></i> DYFI-யில் இணைய</a></div></section>
-<footer class="ft">
+<!-----------bot-----section-------------->
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
+<style>
+/* Main Messenger */
+df-messenger {
+  position: fixed !important;
+  z-index: 9999 !important;
+  right: 16px !important;
+  bottom: 16px !important;
+
+  --df-messenger-button-titlebar-color: #D50000;
+  --df-messenger-button-titlebar-font-color: #ffffff;
+  --df-messenger-chat-background-color: #ffffff;
+  --df-messenger-font-color: #222222;
+  --df-messenger-send-icon: #D50000;
+  --df-messenger-user-message: #D50000;
+  --df-messenger-bot-message: #f2f2f2;
+
+  --df-messenger-chat-window-width: 360px;
+  --df-messenger-chat-window-height: 520px;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+  df-messenger {
+    right: 12px !important;
+    bottom: 12px !important;
+
+    --df-messenger-chat-window-width: calc(100vw - 24px);
+    --df-messenger-chat-window-height: min(70dvh, 560px);
+  }
+}
+
+/* Small phones */
+@media screen and (max-width: 380px) {
+  df-messenger {
+    right: 8px !important;
+    bottom: 8px !important;
+
+    --df-messenger-chat-window-width: calc(100vw - 16px);
+    --df-messenger-chat-window-height: 65dvh;
+  }
+}
+
+/* Desktop */
+@media screen and (min-width: 601px) {
+  df-messenger {
+    --df-messenger-chat-window-width: 360px;
+    --df-messenger-chat-window-height: 520px;
+  }
+}
+</style>
+
+<df-messenger
+  intent="WELCOME"
+  chat-title="DYFI Tamilnadu"
+  agent-id="5b378a03-accb-407c-8e12-e15b8602d3cd"
+  language-code="en"
+  chat-icon="https://dyfitamilnadu.org/assets/images/redstar.png">
+</df-messenger>
+
+<!-- END DYFI CHATBOT -->
+
+
+  
+<!-----------bot-------end------------->
+  <footer class="ft">
   <div class="wrap g">
     <div><h3>DYFI தமிழ்நாடு</h3><p><strong>இந்திய ஜனநாயக வாலிபர் சங்கம்</strong><br>அருணோதயா வளாகம்,<br>ஈ.வே.ரா. நெடுஞ்சாலை,<br>பெரியமேடு, சென்னை - 600 003.<br><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+914425611343">044 - 2561 1343</a><br><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:info@tndyfi.com">info@tndyfi.com</a></p></div>
     <div><h4>உதவி</h4><ul><li><a href="./terms/faq.html">FAQ</a></li></ul><h4 class="mt-4">கொள்கைகள்</h4><ul><li><a href="./constitution.html">அமைப்பு சட்டம்</a></li><li><a href="./terms/tac.html">Terms and Conditions</a></li></ul></div>
