@@ -40,16 +40,24 @@
 <div class="main" id="content">
 <section class="mg-mast"><div class="wrap"><nav aria-label="breadcrumb"><a href="./index.html">முகப்பு</a> / இளைஞர் முழக்கம்</nav>
 <div class="mg-mast-in"><div><h1>இளைஞர் முழக்கம்</h1><p>இளைஞர் செய்தி இதழ் · YOUTH MAGAZINE</p></div><time class="mg-date" id="mgToday"></time></div></div></section>
-<div class="mg-ticker" role="region" aria-label="முக்கியச் செய்திகள்"><span class="mg-tk-l"><i class="fa-solid fa-bolt" aria-hidden="true"></i> முக்கியச் செய்தி</span><div class="mg-tk-v" id="mgTicker"></div></div>
-<section class="sec mg"><div class="wrap">
-<aside class="mg-demo" role="note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><p><b>மாதிரி உள்ளடக்கம்:</b> இப்பக்கத்தில் உள்ள செய்திகள் வடிவமைப்புக் காட்சிக்காக, இந்த இணையதளத்தில் ஏற்கனவே உள்ள தகவல்களிலிருந்து மட்டும் உருவாக்கப்பட்டவை. உண்மையான செய்திகளைச் சேர்க்க <code>assets/js/magazine-data.js</code> கோப்பைத் திருத்தவும்.</p></aside>
-<div class="mg-top"><div class="mg-main"><div id="mgLead"></div><div class="mg-sub" id="mgSub"></div></div>
-<aside class="mg-hl" aria-label="தலைப்புச் செய்திகள்"><h2><i class="fa-solid fa-newspaper" aria-hidden="true"></i> தலைப்புச் செய்திகள்</h2><div class="mg-hl-v"><ul id="mgHL"></ul></div></aside></div>
-<div class="mg-bar"><h2>சமீபத்திய செய்திகள்</h2><div class="mg-chips" id="mgChips" role="group" aria-label="வகை வாரியாகப் பார்க்க"></div></div>
-<div class="mg-feed" id="mgFeed" aria-live="polite"></div>
-<noscript><p class="mg-empty">செய்திகளைக் காண JavaScript தேவை.</p></noscript>
-</div></section>
-<dialog class="ui-dlg mg-dlg" id="mgDlg" aria-labelledby="mgdT"><div class="ui-dh"><h3 id="mgdT"></h3><button class="ui-x" id="mgdX" type="button" aria-label="மூடு"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div><div class="ui-db"><div id="mgdM"></div><div id="mgdI"></div><div class="mg-body" id="mgdB"></div><div id="mgdL"></div><div id="mgdS" class="mg-dsh"></div></div></dialog>
+<section class="mg-embed-section" aria-label="இளைஞர் முழக்கம் செய்திகள்">
+  <div class="mg-embed-frame">
+    <iframe
+      src="https://tndyfi.github.io/Ilangar-muzhakkam/magazine/"
+      title="இளைஞர் முழக்கம் - DYFI Tamil Nadu"
+      loading="lazy"
+      allow="clipboard-write; web-share"
+      referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+  </div>
+</section>
+<style>
+.mg-embed-section{width:100%;margin:0;padding:0;background:var(--bg,#fff)}
+.mg-embed-frame{width:100%;height:1600px;min-height:1000px;overflow:hidden;background:#fff}
+.mg-embed-frame iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+@media(max-width:768px){.mg-embed-frame{height:1900px;min-height:1200px}}
+@media(prefers-reduced-motion:reduce){.mg-embed-frame{scroll-behavior:auto}}
+</style>
 <footer class="ft">
   <div class="wrap g">
     <div><h3>DYFI தமிழ்நாடு</h3><p><strong>இந்திய ஜனநாயக வாலிபர் சங்கம்</strong><br>அருணோதயா வளாகம்,<br>ஈ.வே.ரா. நெடுஞ்சாலை,<br>பெரியமேடு, சென்னை - 600 003.<br><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+914425611343">044 - 2561 1343</a><br><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:info@tndyfi.com">info@tndyfi.com</a></p></div>
@@ -64,8 +72,6 @@
 <script src="./assets/js/dyfi.js"></script>
 <script src="./assets/js/app.js"></script>
 <dialog class="ui-dlg" id="searchDlg" aria-label="தேடுக"><div class="ui-dh"><h3>தேடுக</h3><button class="ui-x" type="button" aria-label="மூடு"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div><div class="ui-db"><input class="ui-in" type="search" placeholder="பக்கத்தைத் தேடுக" aria-label="பக்கத்தைத் தேடுக" autocomplete="off"><div class="ui-rs"></div></div></dialog>
-<script src="./assets/js/magazine-data.js"></script>
-<script src="./assets/js/magazine.js"></script>
 <script src="./assets/js/ui.js"></script>
 <script src="./assets/js/bubble.js" defer></script>
 </body>
