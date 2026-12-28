@@ -148,3 +148,46 @@ body#home :is(.dm,.wg,.ic):hover{box-shadow:none;background:none}
 @keyframes uIn{from{opacity:0;transform:translateY(10px)}}
 .rv{transition:opacity .5s ease,transform .5s ease;transition-delay:var(--d,0ms)}.js-rv .rv:not(.in){opacity:0;transform:translateY(16px)}
 @media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}.rv{transition:none}.js-rv .rv:not(.in){opacity:1;transform:none}}
+
+
+/* DYFI editorial navigation + page transitions */
+:root .side{isolation:isolate}
+:root .side nav li a{position:relative;overflow:hidden;transition:background .24s ease,color .24s ease,transform .24s ease,box-shadow .24s ease}
+:root .side nav li a::before{content:"";position:absolute;left:0;top:18%;bottom:18%;width:3px;border-radius:0 5px 5px 0;background:var(--primary);transform:scaleY(0);transition:transform .24s ease}
+:root .side nav li a:hover{transform:translateX(3px)}
+:root .side nav li a:hover::before,:root .side nav li a.active::before{transform:scaleY(1)}
+:root .main{animation:dyfiPageEnter .42s cubic-bezier(.2,.7,.2,1) both}
+@keyframes dyfiPageEnter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){:root .main{animation:none}:root .side nav li a{transition:none}}
+
+/* 12-photo horizontal story rail above inspiration */
+.dyfi-moments{position:relative;padding:clamp(34px,5vw,64px) 0;background:linear-gradient(180deg,var(--bg),var(--card));overflow:hidden}
+.dyfi-moments__top{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:22px}
+.dyfi-moments__top span,.dyfi-contact-details__head>span{font:700 .68rem var(--ff);letter-spacing:.16em;color:var(--primary)}
+.dyfi-moments__top h2{font:800 clamp(1.45rem,3vw,2.2rem) var(--fd);margin:7px 0;color:var(--text)}
+.dyfi-moments__top p{margin:0;color:var(--muted);font-size:.9rem}
+.dyfi-moments__controls{display:flex;gap:8px;flex:none}
+.dyfi-moments__controls button{width:44px;height:44px;border:1px solid var(--border);border-radius:50%;background:var(--card);color:var(--text);box-shadow:var(--shadow);cursor:pointer;transition:all .2s ease}
+.dyfi-moments__controls button:hover{background:var(--primary);border-color:var(--primary);color:#fff;transform:translateY(-2px)}
+.dyfi-moments__track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,27%);gap:16px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 18px;scrollbar-width:thin;scrollbar-color:var(--primary) var(--border);touch-action:pan-x pan-y;cursor:grab}
+.dyfi-moments__track:active{cursor:grabbing}
+.dyfi-moments__item{position:relative;margin:0;min-width:0;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--border);scroll-snap-align:start;box-shadow:var(--shadow)}
+.dyfi-moments__item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .35s ease}
+.dyfi-moments__item:hover img{transform:scale(1.055);filter:saturate(1.08)}
+.dyfi-moments__item figcaption{position:absolute;inset:auto 0 0;padding:30px 16px 14px;color:#fff;font:700 1rem var(--fd);background:linear-gradient(transparent,rgba(0,0,0,.78))}
+.dyfi-moments__foot{display:flex;justify-content:space-between;color:var(--muted);font:600 .72rem var(--ff);letter-spacing:.1em;padding-top:5px}
+@media(max-width:700px){.dyfi-moments__track{grid-auto-columns:minmax(76vw,76vw);gap:12px}.dyfi-moments__top{align-items:center}.dyfi-moments__top p{font-size:.8rem}.dyfi-moments__controls button{width:38px;height:38px}}
+@media(min-width:701px) and (max-width:1050px){.dyfi-moments__track{grid-auto-columns:minmax(38%,38%)}}
+
+/* Contact details copied from the Team page office information */
+.dyfi-contact-details{margin:28px 0 12px;padding:clamp(22px,4vw,36px);border:1px solid var(--border);border-radius:24px;background:var(--card);box-shadow:var(--shadow)}
+.dyfi-contact-details__head h2{font:800 clamp(1.25rem,2.5vw,1.8rem) var(--fd);margin:7px 0;color:var(--text)}
+.dyfi-contact-details__head p{color:var(--muted);margin:0 0 20px}
+.dyfi-contact-details__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dyfi-contact-details__grid a{display:flex;align-items:flex-start;gap:13px;min-width:0;padding:16px;border:1px solid var(--border);border-radius:16px;background:var(--bg);color:var(--text);text-decoration:none;transition:transform .22s ease,border-color .22s ease}
+.dyfi-contact-details__grid a:hover{transform:translateY(-3px);border-color:var(--primary)}
+.dyfi-contact-details__grid i{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:13px;background:rgba(213,0,0,.1);color:var(--primary)}
+.dyfi-contact-details__grid b,.dyfi-contact-details__grid small{display:block}
+.dyfi-contact-details__grid b{font:700 .95rem var(--fd);margin:1px 0 5px}
+.dyfi-contact-details__grid small{font-size:.82rem;line-height:1.65;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:760px){.dyfi-contact-details__grid{grid-template-columns:1fr}.dyfi-contact-details__grid a{padding:13px}}
