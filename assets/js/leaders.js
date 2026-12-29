@@ -14,7 +14,7 @@
   function img(src, alt) {
     var i = new Image(); i.alt = alt || ""; i.width = 80; i.height = 80; i.loading = "lazy"; i.decoding = "async";
     i.onerror = function () { i.onerror = function () { i.onerror = null; i.src = SVG; }; i.src = PROFILE; };
-    i.src = src || PROFILE; return i;
+    i.src = src || SVG; return i;
   }
   function act(icon, label, href, cls) {
     var a = el("a", "pp-a " + cls); a.href = href; a.title = label; a.setAttribute("aria-label", label);
@@ -35,7 +35,18 @@
   if (io) document.documentElement.classList.add("js-rv");
   function reveal(n, i) { n.classList.add("rv"); n.style.setProperty("--d", (i % 4) * 70 + "ms"); if (io) io.observe(n); }
   function card(r, i) { var c = el("div", "pc"); c.appendChild(person(r, true)); reveal(c, i); return c; }
-  D.stateLeadership.forEach(function (r, i) { $("stLead").appendChild(card(r, i)); });
+  var leadRows = D.stateLeadership.slice(0,18);
+  while (leadRows.length < 18) leadRows.push({name:"",role:"விவரம் விரைவில் புதுப்பிக்கப்படும்",phone:"",photo:""});
+  leadRows.forEach(function (r, i) {
+    var c = card(r, i);
+    var p = el("p", "pp-mini", r.name ? "மாநிலக் குழுவின் பொறுப்பில் செயல்படுபவர்." : "பெயர், பொறுப்பு மற்றும் புகைப்படம் வழங்கப்படவில்லை.");
+    c.querySelector(".pp-b").appendChild(p);
+    $("stLead").appendChild(c);
+  });
+  var leadTrack = $("stLead"), prev = $("dyfiLeadPrev"), next = $("dyfiLeadNext");
+  function moveLead(dir){ if(leadTrack) leadTrack.scrollBy({left:dir*Math.max(leadTrack.clientWidth*.78,240),behavior:"smooth"}); }
+  if(prev) prev.addEventListener("click",function(){moveLead(-1);});
+  if(next) next.addEventListener("click",function(){moveLead(1);});
   D.stateExecutive.forEach(function (r, i) { $("stExec").appendChild(card(r, i)); });
   var filled = 0, pend = 0, named = D.stateLeadership.concat(D.stateExecutive).filter(function (r) { return r.name; }).length;
   var g = $("dgrid"), q = $("dq");
