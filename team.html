@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="./assets/css/app.css">
 <script>document.documentElement.className+=" js";try{var t=localStorage.getItem("dyfi-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="./assets/css/ui.css">
-<link rel="stylesheet" href="./assets/css/bubble.css">
+<link rel="stylesheet" href="./assets/css/dyfi-enhancements.css">
 </head>
 <body id="team" data-page="team" class="">
 <div id="preloader" role="status" aria-label="Loading"><i class="fa-solid fa-star" aria-hidden="true"></i><b>DYFI தமிழ் மாநிலக் குழு</b><span>அனைவருக்கும் | கல்வி | அனைவருக்கும் | வேலை</span></div>
@@ -37,7 +37,7 @@
 <div class="scrim" id="scrim"></div>
 <header class="topbar"><button id="menuBtn" type="button" aria-label="மெனு" aria-expanded="true" aria-controls="side"><i class="fa-solid fa-bars" aria-hidden="true"></i></button><a href="./index.html"><img src="./assets/images/red.png" alt="" width="38" height="38"><span>DYFI தமிழ்நாடு<small>மாநிலக் குழு</small></span></a><button id="searchBtn" type="button" aria-label="தேடுக"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button></header>
 <div class="main" id="content">
-<section class="phead"><div class="wrap"><nav aria-label="breadcrumb"><a href="./index.html">முகப்பு</a> / நிர்வாகிகள்</nav><h1 data-a="t">மாநில தலைமை</h1><p data-a="u" style="--i:2">DYFI தமிழ் மாநிலக் குழு நிர்வாகிகள்</p></div></section><section class="sec"><div class="wrap"><h2 class="grp">மாநில நிர்வாகிகள்</h2><div class="lead-grid" id="stLead"></div><h2 class="grp">மாநில செயற்குழு உறுப்பினர்கள்</h2><div class="lead-grid" id="stExec"></div></div></section>
+<section class="phead"><div class="wrap"><nav aria-label="breadcrumb"><a href="./index.html">முகப்பு</a> / நிர்வாகிகள்</nav><h1 data-a="t">மாநில தலைமை</h1><p data-a="u" style="--i:2">DYFI தமிழ் மாநிலக் குழு நிர்வாகிகள்</p></div></section><section class="sec"><div class="wrap"><h2 class="grp">மாநில நிர்வாகிகள்</h2><div class="dyfi-leader-slider"><div class="dyfi-leader-controls"><button type="button" id="dyfiLeadPrev" aria-label="முந்தைய நிர்வாகிகள்">‹</button><button type="button" id="dyfiLeadNext" aria-label="அடுத்த நிர்வாகிகள்">›</button></div><div class="lead-grid dyfi-leader-track" id="stLead" tabindex="0" aria-label="மாநில நிர்வாகிகள் படத்தொகுப்பு"></div><p class="dyfi-missing">18 இடங்கள் கொண்ட பட்டியல். தற்போது திட்டத்தில் உள்ள உறுதிப்படுத்தப்பட்ட 4 மாநில நிர்வாகிகள் மற்றும் 1 செயற்குழு உறுப்பினர் விவரங்கள் மட்டுமே காட்டப்படுகின்றன; மீதமுள்ள இடங்களுக்கு தகவல் தேவை.</p></div><h2 class="grp">மாநில செயற்குழு உறுப்பினர்கள்</h2><div class="lead-grid" id="stExec"></div></div></section>
 <section class="sec" id="districts"><div class="wrap"><div class="lhead"><h2>மாவட்ட நிர்வாகிகள் – 41 மாவட்டங்கள்</h2></div>
 <div class="lstats"><div><b id="cDist">41</b><span>மாவட்டங்கள்</span></div><div><b id="cAvail">–</b><span>விவரம் உள்ள நிர்வாகிகள் (மாநிலம் + மாவட்டம்)</span></div><div><b id="cPend">–</b><span>மாவட்ட நிர்வாகிகள் விவரம் புதுப்பிக்கப்பட வேண்டும்</span></div></div>
 <label class="sr" for="dq">மாவட்டம் அல்லது நிர்வாகி பெயரைத் தேடுக</label><input class="lsearch" id="dq" type="search" placeholder="மாவட்டம் / தலைவர் / செயலாளர் பெயரைத் தேடுக" autocomplete="off">
@@ -630,6 +630,6 @@
 <script src="./assets/js/leaders.js"></script>
 <dialog class="ui-dlg" id="searchDlg" aria-label="தேடுக"><div class="ui-dh"><h3>தேடுக</h3><button class="ui-x" type="button" aria-label="மூடு"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div><div class="ui-db"><input class="ui-in" type="search" placeholder="பக்கத்தைத் தேடுக" aria-label="பக்கத்தைத் தேடுக" autocomplete="off"><div class="ui-rs"></div></div></dialog>
 <script src="./assets/js/ui.js"></script>
-<script src="./assets/js/bubble.js" defer></script>
+<script src="./assets/js/chatbot.js" defer></script>
 </body>
 </html>
