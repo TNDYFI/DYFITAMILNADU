@@ -1,0 +1,50 @@
+
+/* DYFI requested enhancement layer — additive, preserves original styles */
+:root{--dyfi-red:#D50000}
+html,body{max-width:100%;overflow-x:hidden}
+img{max-width:100%}
+.wg a{color:inherit;text-decoration:none}
+.wg.service-link{cursor:pointer;transition:transform .22s ease,box-shadow .22s ease}
+.wg.service-link:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(30,30,30,.12)}
+.cta{padding:25px 0!important}
+.cta .wrap{max-width:760px;margin:auto;padding:22px 24px!important;border-radius:18px;background:linear-gradient(120deg,#D50000,#a90000);color:#fff;text-align:center;box-shadow:0 12px 30px rgba(213,0,0,.16)}
+.cta h2{margin:0 0 12px!important;font-size:clamp(1.35rem,3vw,2rem)!important}
+.cta .btn-d{display:inline-flex;align-items:center;justify-content:center;padding:10px 20px!important;border-radius:999px;background:#fff!important;color:#D50000!important;font-weight:700}
+.about-unified{background:#fff;border:1px solid #eee;border-radius:20px;padding:clamp(18px,3vw,34px);box-shadow:0 10px 30px rgba(0,0,0,.055)}
+.about-unified .au-section{padding:16px 0;border-bottom:1px solid #ececec}
+.about-unified .au-section:last-child{border-bottom:0}
+.about-unified h2,.about-unified h3{color:#D50000}
+.about-unified p,.about-unified li{line-height:1.9}
+.about-unified ul{padding-left:1.2rem}
+.service-hero{background:linear-gradient(125deg,#1d1d1d,#3b1010 55%,#D50000);color:#fff;border-radius:22px;padding:clamp(26px,5vw,58px);margin:24px auto}
+.service-hero h1{font-size:clamp(1.8rem,4vw,3rem);font-weight:800}
+.service-content{background:#fff;border-radius:18px;padding:clamp(20px,4vw,36px);box-shadow:0 8px 28px rgba(0,0,0,.06);line-height:1.9}
+.service-content h2{color:#D50000}
+.service-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.service-actions a{padding:10px 18px;border-radius:999px;background:#D50000;color:#fff;text-decoration:none;font-weight:700}
+.dyfi-leader-slider{margin:18px 0 28px;padding:18px;background:#fff;border:1px solid #eee;border-radius:20px;box-shadow:0 10px 28px rgba(0,0,0,.055)}
+.dyfi-leader-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,25%);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 2px 14px}
+.dyfi-leader-track .pc{scroll-snap-align:start;min-width:0}
+.dyfi-leader-track .pp{height:100%;padding:16px;border-radius:16px;background:#fafafa}
+.dyfi-leader-track .pp-av{width:100%!important;height:auto!important;aspect-ratio:4/5;display:block;border-radius:12px;overflow:hidden}
+.dyfi-leader-track .pp-av img{width:100%;height:100%;object-fit:cover}
+.dyfi-leader-track .pp-b{padding-top:12px}
+.dyfi-leader-controls{display:flex;justify-content:flex-end;gap:8px;margin-bottom:12px}
+.dyfi-leader-controls button{border:0;background:#D50000;color:#fff;width:40px;height:40px;border-radius:50%;cursor:pointer}
+.dyfi-missing{font-size:.85rem;color:#777;margin-top:8px}
+.district-contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:18px}
+.district-contact-card{border:1px solid #eee;border-left:4px solid #D50000;border-radius:14px;padding:16px;background:#fff;box-shadow:0 5px 18px rgba(0,0,0,.045)}
+.district-contact-card h3{font-size:1.05rem;margin:0 0 12px}
+.district-contact-card a{display:block;color:#D50000;font-weight:700;text-decoration:none;padding:5px 0}
+.dyfi-gallery-extra{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+.dyfi-gallery-extra figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.dyfi-gallery-extra img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.dyfi-gallery-extra figcaption{padding:10px 12px;font-size:.92rem;font-weight:600}
+@media(max-width:760px){.dyfi-leader-track{grid-auto-columns:78%}.dyfi-gallery-extra{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.dyfi-leader-track{grid-auto-columns:88%}.cta .wrap{padding:18px!important}}
+
+.hx{position:relative;isolation:isolate;overflow:hidden}
+.hx:after{content:"";position:absolute;z-index:-1;inset:0;background-image:linear-gradient(90deg,rgba(15,15,15,.25),rgba(15,15,15,.08)),url("../images/che-monochrome.png");background-repeat:no-repeat;background-position:78% center;background-size:auto 92%;opacity:.30;mix-blend-mode:screen;pointer-events:none}
+.hx-in{position:relative;z-index:1}
+
+.pp-mini{font-size:.86rem;line-height:1.6;color:#666;margin:8px 0 0}
